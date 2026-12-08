@@ -19,3 +19,5 @@ class Solution:
             return "Bob"
         else:
             return "Tie"
+
+print('Completed')
