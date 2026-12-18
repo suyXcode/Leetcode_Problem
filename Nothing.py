@@ -6,4 +6,4 @@ print("SQL")
 print("start Aiml")
 print("AI")
 print("Java Fundamental")
-print("Suyash Singh")
+
